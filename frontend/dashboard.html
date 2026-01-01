@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h2>💰 Expense Tracker</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- LEFT COLUMN -->
+    <div class="left">
+
+      <!-- Add Expense -->
+      <div class="card">
+        <h3>Add Expense</h3>
+        <input type="number" id="amount" placeholder="Amount (₹)" />
+        <input type="text" id="category" placeholder="Category" />
+        <input type="text" id="description" placeholder="Description" />
+        <input type="date" id="date" />
+        <button onclick="addExpense()">Add Expense</button>
+      </div>
+
+      <!-- Add Income -->
+      <div class="card">
+        <h3>Add Income</h3>
+        <input type="number" id="incomeAmount" placeholder="Amount (₹)" />
+        <input type="text" id="incomeSource" placeholder="Source" />
+        <select id="incomeFrequency">
+          <option value="monthly">Monthly</option>
+          <option value="weekly">Weekly</option>
+        </select>
+        <input type="date" id="incomeDate" />
+        <button onclick="addIncome()">Add Income</button>
+      </div>
+
+      <!-- Set Budget -->
+      <div class="card">
+        <h3>Set Budget</h3>
+        <input type="text" id="budgetCategory" placeholder="Category" />
+        <input type="number" id="budgetLimit" placeholder="Monthly Limit (₹)" />
+        <button onclick="setBudget()">Save Budget</button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right">
+
+      <!-- Budget Summary -->
+      <div class="card">
+        <h3>Budget Summary</h3>
+        <div id="budgetSummary"></div>
+      </div>
+
+      <!-- Expense List -->
+      <div class="card">
+        <h3>Recent Expenses</h3>
+        <ul id="expenseList" class="expense-list"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

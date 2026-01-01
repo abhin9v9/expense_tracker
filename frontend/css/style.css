@@ -1,0 +1,131 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== BODY (Login/Register stays centered) ===== */
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+/* ===== AUTH PAGES (login/register) ===== */
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: auto;
+  min-width: auto;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#error {
+  color: red;
+  margin-top: 5px;
+}
+
+/* ===== DASHBOARD HEADER ===== */
+.header {
+  background: #1e88e5;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  background: #e53935;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+/* ===== DASHBOARD LAYOUT ===== */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== CARD UI ===== */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* ===== EXPENSE LIST ===== */
+.expense-list {
+  list-style: none;
+  padding: 0;
+}
+
+.expense-list li {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-list button {
+  background: #e53935;
+  padding: 5px 8px;
+  width: auto;
+}
+
+/* ===== BUDGET PROGRESS ===== */
+.progress-bar {
+  width: 100%;
+  background: #eee;
+  border-radius: 5px;
+  margin: 6px 0;
+}
+
+.progress {
+  height: 10px;
+  background: green;
+  border-radius: 5px;
+}
+
+/* ===== RESPONSIVE (MOBILE) ===== */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
